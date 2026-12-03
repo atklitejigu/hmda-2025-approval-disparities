@@ -1,0 +1,7 @@
+loan_purpose_label,applications,approved,originated,denied,approval_rate,origination_rate,denial_rate
+Home purchase,38928,35756,34869,3172,0.919,0.896,0.081
+Refinance,15120,12322,11383,2798,0.815,0.753,0.185
+Cash out refinance,12977,9389,8911,3588,0.724,0.687,0.276
+Other purpose,11680,7288,6448,4392,0.624,0.552,0.376
+Home improvement,11222,7513,6908,3709,0.669,0.616,0.331
+Not applicable,1,1,1,0,1.0,1.0,0.0

@@ -1,0 +1,8 @@
+race_group,applications,approved,originated,denied,approval_rate,origination_rate,denial_rate
+White,15439,14743,14432,696,0.955,0.935,0.045
+Asian,5694,5208,5080,486,0.915,0.892,0.085
+Not available,5360,4946,4794,414,0.923,0.894,0.077
+Hispanic or Latino,3873,3401,3322,472,0.878,0.858,0.122
+Black,2941,2481,2414,460,0.844,0.821,0.156
+Joint,1524,1444,1421,80,0.948,0.932,0.052
+Other or multiple races,209,190,185,19,0.909,0.885,0.091

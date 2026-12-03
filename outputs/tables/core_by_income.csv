@@ -1,0 +1,6 @@
+income_group,applications,approved,originated,denied,approval_rate,origination_rate,denial_rate
+$75K to $150K,12666,11624,11338,1042,0.918,0.895,0.082
+$150K to $250K,11340,10759,10552,581,0.949,0.931,0.051
+Over $250K,8495,8147,7933,348,0.959,0.934,0.041
+Under $75K,2272,1633,1580,639,0.719,0.695,0.281
+Not reported,267,250,245,17,0.936,0.918,0.064

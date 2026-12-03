@@ -1,0 +1,36 @@
+income_group,race_group,applications,approved,originated,denied,approval_rate,origination_rate,denial_rate
+$150K to $250K,White,5303,5131,5044,172,0.968,0.951,0.032
+$75K to $150K,White,5008,4772,4659,236,0.953,0.93,0.047
+Over $250K,White,4166,4047,3964,119,0.971,0.952,0.029
+$75K to $150K,Asian,2114,1918,1879,196,0.907,0.889,0.093
+$75K to $150K,Hispanic or Latino,2098,1898,1850,200,0.905,0.882,0.095
+$150K to $250K,Not available,1839,1724,1679,115,0.937,0.913,0.063
+$150K to $250K,Asian,1757,1644,1610,113,0.936,0.916,0.064
+$75K to $150K,Not available,1620,1471,1430,149,0.908,0.883,0.092
+Over $250K,Not available,1601,1528,1469,73,0.954,0.918,0.046
+$75K to $150K,Black,1418,1186,1151,232,0.836,0.812,0.164
+Over $250K,Asian,1407,1338,1285,69,0.951,0.913,0.049
+$150K to $250K,Black,916,825,803,91,0.901,0.877,0.099
+$150K to $250K,Hispanic or Latino,906,841,830,65,0.928,0.916,0.072
+Under $75K,White,831,668,642,163,0.804,0.773,0.196
+Over $250K,Joint,611,588,579,23,0.962,0.948,0.038
+$150K to $250K,Joint,546,525,519,21,0.962,0.951,0.038
+Under $75K,Hispanic or Latino,533,349,336,184,0.655,0.63,0.345
+Over $250K,Black,368,325,320,43,0.883,0.87,0.117
+Under $75K,Asian,361,255,253,106,0.706,0.701,0.294
+$75K to $150K,Joint,324,300,292,24,0.926,0.901,0.074
+Over $250K,Hispanic or Latino,315,294,289,21,0.933,0.917,0.067
+Under $75K,Not available,272,198,191,74,0.728,0.702,0.272
+Under $75K,Black,225,134,129,91,0.596,0.573,0.404
+Not reported,White,131,125,123,6,0.954,0.939,0.046
+$75K to $150K,Other or multiple races,84,79,77,5,0.94,0.917,0.06
+$150K to $250K,Other or multiple races,73,69,67,4,0.945,0.918,0.055
+Not reported,Asian,55,53,53,2,0.964,0.964,0.036
+Not reported,Not available,28,25,25,3,0.893,0.893,0.107
+Under $75K,Joint,28,17,17,11,0.607,0.607,0.393
+Over $250K,Other or multiple races,27,27,27,0,1.0,1.0,0.0
+Under $75K,Other or multiple races,22,12,12,10,0.545,0.545,0.455
+Not reported,Hispanic or Latino,21,19,17,2,0.905,0.81,0.095
+Not reported,Joint,15,14,14,1,0.933,0.933,0.067
+Not reported,Black,14,11,11,3,0.786,0.786,0.214
+Not reported,Other or multiple races,3,3,2,0,1.0,0.667,0.0

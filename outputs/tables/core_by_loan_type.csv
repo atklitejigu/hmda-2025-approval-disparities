@@ -1,0 +1,5 @@
+loan_type_label,applications,approved,originated,denied,approval_rate,origination_rate,denial_rate
+Conventional,24567,22844,22288,1723,0.93,0.907,0.07
+VA,6485,6158,6039,327,0.95,0.931,0.05
+FHA,3902,3338,3249,564,0.855,0.833,0.145
+USDA,86,73,72,13,0.849,0.837,0.151
