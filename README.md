@@ -2,7 +2,7 @@
 
 Analysis of 2025 Home Mortgage Disclosure Act (HMDA) data for the Arlington, Alexandria, Reston metropolitan division (MSA/MD 11694), cleaned in Python and visualized in Tableau.
 
-**Live dashboard:** [Tableau Public](https://public.tableau.com/app/profile/alazar.tesfaye/viz/2025ApprovalDiparity)
+**Live dashboard:** [Tableau Public](https://public.tableau.com/app/profile/NEWNAME/viz/2025ApprovalDiparity)
 
 ![Dashboard: race and income](outputs/figures/dashboard_income.png)
 ![Dashboard: race and age](outputs/figures/dashboard_age.png)
