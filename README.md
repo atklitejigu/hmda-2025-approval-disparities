@@ -67,3 +67,7 @@ HMDA_2025_Tableau_Project/
 ## Tools
 
 Python (pandas, NumPy), Jupyter, Tableau Public
+
+## Related project
+
+[How Much of the Mortgage Approval Gap Do Underwriting Factors Explain?](https://github.com/atklitejigu/hmda-2025-approval-model) fits logistic regression models to the same 2025 data and finds that income, debt to income, loan to value and loan type explain about 44% of the Black and White approval gap. [Live app](https://hmda-2025-approval-model.streamlit.app).
