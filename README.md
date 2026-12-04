@@ -9,6 +9,8 @@ Analysis of 2025 Home Mortgage Disclosure Act (HMDA) data for the Arlington, Ale
 
 **Write-up:** [Mortgage Approval Disparities: 2025 HMDA Evidence (PDF)](docs/HMDA_2025_Approval_Disparities_Writeup.pdf)
 
+**Write-up:** [Mortgage Approval Disparities: 2025 HMDA Evidence (PDF)](docs/HMDA_2025_Approval_Disparities_Writeup.pdf)
+
 ## Question
 
 How do mortgage approval rates differ by race and ethnicity, and does the gap remain within the same income and age groups?
