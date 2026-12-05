@@ -1,4 +1,4 @@
-# Disparities in Mortgage Approval Rates: DC Metro HMDA 2025
+# Disparities in Mortgage Approval Rates: 2025 HMDA, Arlington, Alexandria, Reston Division
 
 Analysis of 2025 Home Mortgage Disclosure Act (HMDA) data for the Arlington, Alexandria, Reston metropolitan division (MSA/MD 11694), cleaned in Python and visualized in Tableau.
 
